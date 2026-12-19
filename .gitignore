@@ -1,0 +1,81 @@
+# ==============================
+# PYTHON / FASTAPI BACKEND
+# ==============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==============================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# REACT / VITE FRONTEND
+# ==============================
+node_modules/
+dist/
+.vite/
+*.local
+
+# ==============================
+# DATABASE
+# ==============================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==============================
+# IDE / EDITORS
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# LOGS / TEMPORARY FILES
+# ==============================
+*.log
+logs/
+temp/
+tmp/
+
+# ==============================
+# CERTIFICATES / PRIVATE KEYS
+# ==============================
+certs/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ==============================
+# OPERATING SYSTEM
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# UPLOADS / GENERATED FILES
+# ==============================
+uploads/
+media/
+generated/
+__generated__/
+*.bak
+*.tmp

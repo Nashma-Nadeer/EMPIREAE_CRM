@@ -1,0 +1,16 @@
+alembic==1.20.1
+argon2-cffi==25.1.0
+cryptography==51.0.1
+fastapi==0.168.1
+passlib==1.9.6
+psycopg2-binary==2.9.13
+pyotp==2.12.5
+python-dotenv==1.2.4
+python-jose==3.5.0
+python-multipart==0.0.36
+pydantic==2.14.4
+pydantic-settings==2.16.4
+opencv-python-headless==5.1.0.95
+numpy==2.4.6
+SQLAlchemy==2.1.10
+uvicorn==0.58.0
